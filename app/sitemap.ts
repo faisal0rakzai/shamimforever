@@ -88,8 +88,9 @@ const BASE_URL = 'https://www.shamimforever.com'
      { path: '/founder-leadership', priority: 0.94, changeFrequency: 'monthly' as const },
      { path: '/corporate/leadership-governance', priority: 0.96, changeFrequency: 'monthly' as const },
      { path: '/authenticate', priority: 0.89, changeFrequency: 'monthly' as const },
-     { path: '/corporate', priority: 0.95, changeFrequency: 'monthly' as const },
-     { path: '/corporate/faq', priority: 0.89, changeFrequency: 'monthly' as const },
+    { path: '/corporate', priority: 0.95, changeFrequency: 'monthly' as const },
+    { path: '/orakzai-foundation/', priority: 0.95, changeFrequency: 'monthly' as const },
+    { path: '/corporate/faq', priority: 0.89, changeFrequency: 'monthly' as const },
     { path: '/brand-facts', priority: 0.94, changeFrequency: 'monthly' as const },
     { path: '/corporate-information', priority: 0.92, changeFrequency: 'monthly' as const },
     { path: '/sustainability', priority: 0.86, changeFrequency: 'monthly' as const },
@@ -156,4 +157,4 @@ const BASE_URL = 'https://www.shamimforever.com'
     const allEntries = [...staticEntries, ...glossaryEntries, ...productEntries, ...collectionEntries]
     return Array.from(new Map(allEntries.map((entry) => [entry.url, entry])).values())
   }
-  
+

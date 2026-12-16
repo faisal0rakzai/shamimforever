@@ -1501,7 +1501,7 @@ export default function OurStoryPage() {
             </div>
             <MagneticBtn href="/shop" variant="outline">Enter the Atelier</MagneticBtn>
             <div style={{ display:'flex', flexDirection:'column', gap:'0.75rem', alignItems:'center' }} className="sm:items-end">
-              {[{label:'Sovereign Panel',href:'/sovereign-panel'},{label:'Virtual Atelier',href:'/virtual-atelier'}].map(l=>(
+              {[{label:'Sovereign Panel',href:'/sovereign-panel'},{label:'Virtual Atelier',href:'/virtual-atelier'},{label:'Foundation commitment',href:'/orakzai-foundation'}].map(l=>(
                 <a key={l.label} href={l.href}
                   className="gold-cap gold-link-center"
                   style={{ color:'rgba(248,248,248,0.2)', textDecoration:'none' }}>

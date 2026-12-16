@@ -81,6 +81,7 @@ const directoryGroups = [
       ['/brand-facts', 'Brand Facts', 'A concise factual reference for Shamim Forever.'],
       ['/corporate-information', 'Corporate Information', 'Confirmed public information and verification notes.'],
       ['/sustainability', 'Sustainability', 'Materials, longevity, operations and future commitments.'],
+      ['/orakzai-foundation', 'Orakzai Foundation Commitment', 'The House’s announced 40% net-profit humanitarian commitment.'],
       ['/policies', 'Policies & Legal', 'Public policy, terms, privacy and legal resources.'],
     ],
   },
