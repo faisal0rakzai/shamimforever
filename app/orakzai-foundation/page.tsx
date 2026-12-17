@@ -25,7 +25,7 @@ const structuredData = {
   '@graph': [
     { '@type': 'WebPage', '@id': `${pageUrl}#page`, url: pageUrl, name: metadata.title?.toString(), description: metadata.description, isPartOf: { '@id': `${siteUrl}/#website` }, about: [{ '@id': `${siteUrl}/#organization` }, { '@id': 'https://www.orakzai.org/#organization' }] },
     { '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: 'Shamim Forever', url: siteUrl, founder: { '@type': 'Person', name: 'Faisal Orakzai' }, description: 'A sovereign luxury house built around craftsmanship, identity, provenance and lasting value.' },
-    { '@type': 'Organization', '@id': 'https://www.orakzai.org/#organization', name: 'Orakzai Foundation', url: 'https://www.orakzai.org/', description: 'An independent humanitarian and community development initiative; legal registration remains pending.' },
+    { '@type': 'Organization', '@id': 'https://www.orakzai.org/#organization', name: 'Orakzai Foundation', url: 'https://www.orakzai.org/', description: 'An independent humanitarian and community development initiative focused on education, humanitarian assistance, opportunity and community development.' },
   ],
 }
 
